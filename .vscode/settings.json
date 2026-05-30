@@ -1,0 +1,10 @@
+{
+    "SAP HANA Database Explorer.ShowXsAdvancedConnections": true,
+    "sqltools.connections": [
+        {
+            "driver": "SQLite",
+            "database": "${workspaceFolder:poapp}/db.sqlite",
+            "name": "SQLliteDB"
+        }
+    ]
+}
