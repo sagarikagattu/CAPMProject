@@ -1,0 +1,346 @@
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:12.497155] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:12.609224] Updating process: "web" (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:41.969741] Uploading app package for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:42.167846] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.017235] Stopping app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.053147] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance a49d28b6-f83c-4820-6ed4-ce34 (STDOUT, CELL)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.219128] Creating build for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.648371] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.719392] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:52.719478] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:53.480548] Security group rules were updated (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:53.574337] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:54.140079] Downloading app package... (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:54.140108] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:54.217534] Downloaded build artifacts cache (220B) (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:55.213889] Downloaded app package (6.9M) (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:55.332309] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:55.741459] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:55.741512] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:55.741517] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.845751] -----> Installing binaries (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.846527] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.846541] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.846634] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.846717] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T02:59:59.846951] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.394763] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.394790] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.394971] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.765494] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.765524] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767472] NODE_ENV=production (STDOUT, STG)#
+#2026 06 06 03:10:13.834#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767531] NODE_HOME=/tmp/contents1300378906/deps/0/node (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767543] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767623] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767632] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767637] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767708] -----> Building dependencies (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767716] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:02.767809] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.542319] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.543871] npm notice (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.543890] npm notice New minor version of npm available! 11.6.2 -> 11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.543895] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.543897] npm notice To update run: npm install -g npm@11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.543899] npm notice (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:03.614495] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:04.574997] removed 14 packages in 871ms (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:04.575205] 25 packages are looking for funding (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:04.575278] run `npm fund` for details (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:05.806451] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:15.985796] Exit status 0 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:15.985843] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:15.985887] Uploading droplet... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:15.986194] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:16.009053] Uploaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:16.741647] Creating droplet for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:22.808602] Uploaded droplet (60.2M) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:22.836376] Uploading complete (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:23.334523] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:23.334552] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:23.384987] Staging complete for build d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:26.292308] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance d7b8611d-0031-4b4e-8325-785b96410f86 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:31.985757] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({:droplet_guid=>"ecd27701-c182-4ed8-a46f-e419f4293d2c"}) (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:32.192317] Creating revision for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:32.224338] Starting app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:32.457349] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 665e3b6f-a897-48f6-61f3-ca52 (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:33.173332] Security group rules were updated (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:33.264679] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 665e3b6f-a897-48f6-61f3-ca52 (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:33.843158] Downloading droplet... (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:38.741473] Downloaded droplet (60.2M) (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:38.741652] Starting health monitoring of container (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:38.869444] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:39.078330] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:39.516524] > poapp@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:39.516555] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:39.873044] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:39.871Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:39.873528] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:40.151834] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:40.151Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"connect to db > hana {\n  database_id: '3d0eedf0-3138-4826-b4a2-32fa2c52c691',\n  host: '3d0eedf0-3138-4826-b4a2-32fa2c52c691.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://3d0eedf0-3138-4826-b4a2-32fa2c52c691.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=DD52F507681243839320609956CED790',\n  schema: 'DD52F507681243839320609956CED790',\n  certificate: '...',\n  hdi_user: 'DD52F507681243839320609956CED790_0BKR89ZWBFE0UMCBC2KJGVA66_DT',\n  hdi_password: '...',\n  user: 'DD52F507681243839320609956CED790_0BKR89ZWBFE0UMCBC2KJGVA66_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:40.183685] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:40.183Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"using auth strategy { kind: 'xsuaa' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:40.240420] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:40.240Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"serving CatalogService {\n  at: [ '/odata/v4/cat-service' ],\n  decl: 'srv/csn.json:1237',\n  impl: 'srv/cat-service.js'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:40.246494] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:40.245Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:40.254745] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:00:40.254Z","layer":"cds","component_type":"application","container_id":"10.32.1.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"server v9.9.1 launched in 726 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:41.357179] Container became healthy (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:41.384751] Process became ready with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 payload: {"instance"=>"665e3b6f-a897-48f6-61f3-ca52", "index"=>0, "cell_id"=>"684caff8-89cd-492b-be01-b3d0835f1763", "ready"=>true, "version"=>"c4e5a7a9-cc30-48e8-ada3-7ae5e493a257"} (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:59.179338] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance a49d28b6-f83c-4820-6ed4-ce34 (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:00:59.335216] Exit status 137 (STDOUT, PROXY)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:01:01.460626] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance a49d28b6-f83c-4820-6ed4-ce34 (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:09:25.418206] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:09:25.527988] Updating process: "web" (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:09:54.053411] Uploading app package for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:09:54.252353] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.157997] Stopping app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.190349] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 665e3b6f-a897-48f6-61f3-ca52 (STDOUT, CELL)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.363102] Creating build for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.706033] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.742117] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:04.742249] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:05.487122] Security group rules were updated (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:05.597364] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:06.744536] Downloading app package... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:06.744600] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:06.840803] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:07.895005] Downloaded app package (6.9M) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:07.995960] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:08.360572] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:08.360604] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:08.360608] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.482822] -----> Installing binaries (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.483014] engines.node (package.json): >=20 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.483031] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.483038] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.483059] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 06 03:10:13.835#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27031#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:12.483250] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.058921] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.058957] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.059113] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.438740] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.438768] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.440927] NODE_ENV=production (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.440967] NODE_HOME=/tmp/contents1591616171/deps/0/node (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441096] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441105] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441122] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441215] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441341] -----> Building dependencies (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441382] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:15.441516] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.196342] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.197871] npm notice (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.197894] npm notice New minor version of npm available! 11.6.2 -> 11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.197897] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.197900] npm notice To update run: npm install -g npm@11.16.0 (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.197907] npm notice (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:16.266176] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:17.288525] removed 14 packages in 941ms (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:17.288956] 25 packages are looking for funding (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:17.288987] run `npm fund` for details (STDOUT, STG)#
+#2026 06 06 03:10:23.945#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27038#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:18.257481] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.015362] Exit status 0 (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.015419] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.015465] Uploading droplet... (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.015510] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.044555] Uploaded build artifacts cache (223B) (STDOUT, STG)#
+#2026 06 06 03:10:33.969#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15705#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:28.721173] Creating droplet for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:33.786329] Uploaded droplet (60.2M) (STDOUT, STG)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:33.809481] Uploading complete (STDOUT, STG)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:34.710730] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, STG)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:34.710773] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, STG)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:34.762266] Staging complete for build ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, API)#
+#2026 06 06 03:10:44.033#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-15976#
+[PollStageAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:37.609296] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance ad1dcf4b-b4a7-44cb-94c7-8955e9ccc414 (STDOUT, STG)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:44.098845] Updated app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 ({:droplet_guid=>"c9567f89-1435-4890-9838-b3ff9e342491"}) (STDOUT, API)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:44.305533] Creating revision for app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:44.342483] Starting app with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 (STDOUT, API)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:44.581719] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 4171a8c6-d989-449c-4942-fe7f (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:45.297073] Security group rules were updated (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:45.528737] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 4171a8c6-d989-449c-4942-fe7f (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:45.890551] Downloading droplet... (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:50.528439] Downloaded droplet (60.2M) (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:50.528581] Starting health monitoring of container (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:50.654943] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:50.864863] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:51.338045] > poapp@1.0.0 start (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:51.338084] > cds-serve (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:51.730508] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:51.728Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"loaded model from 1 file(s):\n ","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:51.731099] srv/csn.json (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:52.061701] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:52.060Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"connect to db > hana {\n  database_id: '3d0eedf0-3138-4826-b4a2-32fa2c52c691',\n  host: '3d0eedf0-3138-4826-b4a2-32fa2c52c691.hna1.prod-us10.hanacloud.ondemand.com',\n  port: '443',\n  driver: 'com.sap.db.jdbc.Driver',\n  url: 'jdbc:sap://3d0eedf0-3138-4826-b4a2-32fa2c52c691.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=DD52F507681243839320609956CED790',\n  schema: 'DD52F507681243839320609956CED790',\n  certificate: '...',\n  hdi_user: 'DD52F507681243839320609956CED790_0BKR89ZWBFE0UMCBC2KJGVA66_DT',\n  hdi_password: '...',\n  user: 'DD52F507681243839320609956CED790_0BKR89ZWBFE0UMCBC2KJGVA66_RT',\n  password: '...'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:52.099405] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:52.098Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"using auth strategy { kind: 'xsuaa' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:52.160237] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:52.159Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"serving CatalogService {\n  at: [ '/odata/v4/cat-service' ],\n  decl: 'srv/csn.json:1237',\n  impl: 'srv/cat-service.js'\n}","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:52.169974] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:52.169Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"server listening on { url: 'http://localhost:8080' }","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:52.171419] {"level":"info","logger":"cds","timestamp":"2026-06-06T03:10:52.171Z","layer":"cds","component_type":"application","container_id":"10.32.3.6","component_id":"15494481-5ab9-4d4a-a1c7-b257a5fc1f66","component_name":"poapp-srv","component_instance":0,"source_instance":0,"organization_name":"78ee3c76trial","organization_id":"5e936fd3-0b25-45ce-851c-55dd8359b260","space_name":"dev","space_id":"a1f847ff-0157-46c4-b760-9620da3b0c6f","msg":"server v9.9.1 launched in 820 ms","type":"log"} (STDOUT, APP/PROC/WEB)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:53.435747] Container became healthy (STDOUT, CELL)#
+#2026 06 06 03:10:54.069#Z#DEBUG#15109a62-6155-11f1-a2ca-eeee0a8bbd31.poapp-srv#flowable-async-job-executor-thread-27056#
+[PollStartAppStatusExecution] 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 [2026-06-06T03:10:53.459069] Process became ready with guid 15494481-5ab9-4d4a-a1c7-b257a5fc1f66 payload: {"instance"=>"4171a8c6-d989-449c-4942-fe7f", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "ready"=>true, "version"=>"deb04953-ceff-4695-a927-8933f47b92d9"} (STDOUT, API)#

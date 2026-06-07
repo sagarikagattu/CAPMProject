@@ -23,6 +23,7 @@ http://localhost:4004/odata/v4/cat-service/ProductSrv/$count
  
 ### Get all orders and item details
 http://localhost:4004/odata/v4/cat-service/PurchaseOrderSrv
+Authorization: Basic viewer:viewer
 
 ### Provide discount using instance bounded action based on the parameter passed
 POST http://localhost:4004/odata/v4/cat-service/PurchaseOrderSrv/74867AD200E41EDBA5D8B0C98DC28052/discountPrice

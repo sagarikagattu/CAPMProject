@@ -3,7 +3,7 @@ using { poapp.db as database  } from '../db/datamodel';
  
 //service MyService {
 
-service CatalogService @(path: 'cat-service'){
+service CatalogService @(path: 'cat-service', requires: 'authenticated-user') {
  
     entity ProductSrv as projection on database.master.Products;
  
@@ -12,7 +12,7 @@ service CatalogService @(path: 'cat-service'){
     entity AddressesSrv as projection on database.master.Addresses;
  
     entity EmployeeSrv as projection on database.master.Employees;
-    
+
     entity PurchaseOrderSrv as projection on database.transaction.PurchaseOrders{
         *,
         case OVERALL_STATUS
